@@ -3,5 +3,45 @@ Here are written done some thoughts about the User Interface
 ## Login page
 
  - Labels are cliquable but it doesn't do anything
-  - TODO fix the label `for` attribute along with the `id` attribute in inputs
- - 
+  - TODO fix the labels `for` attribute
+  - TODO fix the inputs `id` attribute
+
+## Configuration settings page
+
+ - The dates selector remains visible though it's not useful for this page
+ - parameters keys are clickable, this is not useful
+ - Text in the first column in table are centered, this looks weird
+ - Sorting doesn't seem really useful
+ - CSV export button could be less prominent
+
+## Main menu (navigation bar)
+
+ - Some elements are clickable even if they have no influence
+ - The name of the chosen is displayed. It could be removed since it's a duplication with the underneath breadcrumb
+ - Logout button could be prettier -> add an icon
+ - Logo is clickable but it doesn't do anything
+
+## Query page
+
+ - The first bloc in the page is high even if almost empty
+  - TODO make its height relative to its content
+  - TODO a `max-height` with `overflow: auto`
+ - Footer in the first bloc is sometimes cropped
+ - SQL font size is really big
+ - PGCACHE tab: 3 charts on the same line
+
+## Left menu
+
+ - This menu is not really useful
+  - "Configuration overview" to be put elsewhere
+  - Selection of database to be put elsewhere
+
+## Footer
+ - Margin is missing on left and right side
+ - Colors are not consistent, everything is green though not everything is clickable
+
+## General comments
+
+ - Tables: the "no data" statement is shown with only one column, the table grid is somewhat broken
+ - Colors consistency should be improved (links, texts, ...)
+ 
