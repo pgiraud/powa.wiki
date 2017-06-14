@@ -1,4 +1,4 @@
-Here are written done some thoughts about the User Interface
+Here are written some thoughts about the User Interface of PoWA
 
 ## Login page
 
