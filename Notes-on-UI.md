@@ -25,9 +25,10 @@ Here are written some thoughts about the User Interface of PoWA
 ## Query page
 
  - The first bloc in the page is high even if almost empty
-  - TODO make its height relative to its content
-  - TODO a `max-height` with `overflow: auto`
+   - TODO make its height relative to its content
+   - TODO a `max-height` with `overflow: auto`
  - Footer in the first bloc is sometimes cropped
+![capture du 2017-06-14 13-42-04](https://user-images.githubusercontent.com/319774/27130614-4f349320-5107-11e7-991a-77a9dd2fea36.png)
  - SQL font size is really big
  - PGCACHE tab: 3 charts on the same line
 
