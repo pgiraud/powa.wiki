@@ -49,4 +49,4 @@ Here are written some thoughts about the User Interface of PoWA
  - Date range picker is divided into two parts. It isn't useful ~~since inputs are not editable~~ (actually they are) and a picker dropdown shows up as soon as an input is clicked.
    - TODO: use a single (not editable) input (see temBoard)
  - ID number for a query doesn't seem to be useful
- 
+ - '# of execution' could be replaced by something more meaninfull 'Number of executions', 'Exécution count', or simply 'Executions'. 'Executed **xxx** times' would work as well.
