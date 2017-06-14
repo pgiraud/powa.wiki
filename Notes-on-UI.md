@@ -47,4 +47,6 @@ Here are written some thoughts about the User Interface of PoWA
  - Colors consistency should be improved (links, texts, ...)
  - Date range is not kept when navigating from one page to an other (always switches to '1 day')
  - Date range picker is divided into two parts. It isn't useful ~~since inputs are not editable~~ (actually they are) and a picker dropdown shows up as soon as an input is clicked.
+   - TODO: use a single (not editable) input (see temBoard)
+ - ID number for a query doesn't seem to be useful
  
