@@ -18,7 +18,7 @@ Here are written some thoughts about the User Interface of PoWA
 ## Main menu (navigation bar)
 
  - Some elements are clickable even if they have no influence
- - The name of the chosen is displayed. It could be removed since it's a duplication with the underneath breadcrumb
+ - The name of the chosen database is displayed. It could be removed since it's a duplication with the underneath breadcrumb
  - Logout button could be prettier -> add an icon
  - Logo is clickable but it doesn't do anything
 
