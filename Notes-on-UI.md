@@ -5,6 +5,7 @@ Here are written some thoughts about the User Interface of PoWA
  - Labels are cliquable but it doesn't do anything
    - TODO fix the labels `for` attribute
    - TODO fix the inputs `id` attribute
+ - Login form is too large
 
 ## Configuration settings page
 
