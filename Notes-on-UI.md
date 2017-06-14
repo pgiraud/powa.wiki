@@ -52,3 +52,4 @@ Here are written some thoughts about the User Interface of PoWA
  - ID number for a query doesn't seem to be useful
  - '# of execution' could be replaced by something more meaninfull 'Number of executions', 'Exécution count', or simply 'Executions'. 'Executed **xxx** times' would work as well.
  - Display only relevant values for time duration ("23 hours 37 min 10 s 624 ms 690 µs" -> "23 hours 37 min" -> "23 h 37 m")
+ - Table headers should be consistent between databases list and queries list for a database
