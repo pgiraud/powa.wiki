@@ -3,8 +3,8 @@ Here are written some thoughts about the User Interface of PoWA
 ## Login page
 
  - Labels are cliquable but it doesn't do anything
-  - TODO fix the labels `for` attribute
-  - TODO fix the inputs `id` attribute
+   - TODO fix the labels `for` attribute
+   - TODO fix the inputs `id` attribute
 
 ## Configuration settings page
 
