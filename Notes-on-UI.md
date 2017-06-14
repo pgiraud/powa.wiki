@@ -45,4 +45,5 @@ Here are written some thoughts about the User Interface of PoWA
 
  - Tables: the "no data" statement is shown with only one column, the table grid is somewhat broken
  - Colors consistency should be improved (links, texts, ...)
+ - Date range is not kept when navigating from one page to an other (always switches to '1 day')
  
