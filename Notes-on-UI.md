@@ -1,5 +1,7 @@
 Here are written some thoughts about the User Interface of PoWA
 
+# Current state
+
 ## Login page
 
  - Labels are cliquable but it doesn't do anything
@@ -54,3 +56,32 @@ Here are written some thoughts about the User Interface of PoWA
  - Display only relevant values for time duration ("23 hours 37 min 10 s 624 ms 690 µs" -> "23 hours 37 min" -> "23 h 37 m")
  - Table headers should be consistent between databases list and queries list for a database
  - Elispsis should be used to indicate that SQL statement has been truncated
+
+# Possible enhancements
+
+## Home Page
+![home](https://user-images.githubusercontent.com/319774/27481517-3cf0b258-581d-11e7-83a6-ad27f810eb0b.png)
+
+ - 1 - Postgres settings accessible from top bar,
+ - 2 - If no database is selected, breadcrumb shows a dropdown button to select database,
+ - 3 - Date range appears as a single field
+ - 4 - Add icon next to logout button,
+ - 5 - Export buttons more unadvertised,
+ - 6 - Tables cleared off (see http://www.darkhorseanalytics.com/blog/clear-off-the-table):
+   - Remove borders,
+   - Decrease precision of durations,
+   - Use color only for links,
+   - Get rid of pagination as much as possible
+   - Use sorting sparingly
+   - Don't center text (align left for text, right for numbers)
+
+## Settings
+
+![configuration](https://user-images.githubusercontent.com/319774/27481519-3f4c6cf4-581d-11e7-9bd7-ca539da41241.png)
+
+ - 1 - Clear off table and use scroll if relevant
+
+## Database
+
+![database](https://user-images.githubusercontent.com/319774/27481522-40fbc112-581d-11e7-95c0-10f0f9631c56.png)
+
