@@ -57,7 +57,7 @@ Here are written some thoughts about the User Interface of PoWA
  - Table headers should be consistent between databases list and queries list for a database
  - Elispsis should be used to indicate that SQL statement has been truncated
 
-# Possible enhancements
+# Mockups
 
 ## Home Page
 ![home](https://user-images.githubusercontent.com/319774/27481517-3cf0b258-581d-11e7-83a6-ad27f810eb0b.png)
